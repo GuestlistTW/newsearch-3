@@ -1,8 +1,8 @@
 /* 介面樣式：尼爾的平面選單。網址加 ?ui=a 可看舊的金屬框 */
 {const s=document.createElement('style');s.textContent=String.raw`/* 尼爾的平面排版，加上石板的顆粒 */
 .nu{--iv:#dad4bd;--dk:rgba(43,41,33,.9);--ln:rgba(218,212,189,.55);--gr:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.95' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .1 0 0 0 0 .09 0 0 0 0 .06 0 0 0 .3 -.08'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E")}
-/* 一般按鈕：深色板、上下細線、左側小方塊；按下由左往右填滿 */
-.nu #ui .pl{border:0;border-image:none;height:52px;padding:0 10px 0 22px;color:#eee8d4;text-shadow:none;filter:none;box-shadow:inset 0 1px var(--ln),inset 0 -1px var(--ln),0 8px 16px -6px rgba(8,8,5,.7);background:var(--gr),linear-gradient(var(--iv),var(--iv)) 0 0/0% 100% no-repeat,var(--dk);transition:background-size .28s cubic-bezier(.3,.8,.3,1),color .16s .06s,translate .12s}
+/* 一般按鈕：深色板、上下細線、左側小方塊；一碰就反白，不用按住（使用者 2026-12-26 決定） */
+.nu #ui .pl{border:0;border-image:none;height:52px;padding:0 10px 0 22px;color:#eee8d4;text-shadow:none;filter:none;box-shadow:inset 0 1px var(--ln),inset 0 -1px var(--ln),0 8px 16px -6px rgba(8,8,5,.7);background:var(--gr),linear-gradient(var(--iv),var(--iv)) 0 0/0% 100% no-repeat,var(--dk);transition:none}
 .nu #ui .pl::before{content:"";position:absolute;left:9px;top:50%;width:7px;height:7px;margin-top:-3.5px;background:currentColor}
 .nu #ui .pl:active:not([aria-disabled]):not(#tabs){background-size:auto,100% 100%,auto;color:#2b2921;translate:0 1px;filter:none}
 @media(hover:hover){.nu #ui .pl:hover:not([aria-disabled]):not(#tabs):not(.iv){background-size:auto,100% 100%,auto;color:#2b2921;filter:none}}

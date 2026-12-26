@@ -82,7 +82,7 @@ dl div.pr:not(.na) dd{font-family:var(--sf);font-size:28px;font-weight:600;line-
 .opts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}#ui .b[aria-disabled]{justify-content:center}#ui .opts .b{min-height:48px;justify-content:center;font-size:14px;font-weight:500;padding:0}
 #shut,#gx,#ixx{width:48px}#shut svg,#gx svg,#ixx svg{width:16px;height:16px;stroke-width:1.8}
 #shut{position:absolute!important;right:-4px;top:-4px;z-index:1}
-#tip{position:absolute;left:50%;transform:translateX(-50%);margin:0;white-space:nowrap;font-size:14px;color:var(--cr);text-shadow:0 0 8px #14130f,0 0 3px #14130f;transition:opacity .5s}.used #tip{opacity:0}
+#tip{position:absolute;left:50%;transform:translateX(-50%);margin:0;white-space:nowrap;font-size:14px;color:var(--cr);text-shadow:0 0 8px #14130f,0 0 3px #14130f;transition:opacity .5s}.used #tipt{display:none}#tip{text-align:center}#price{display:block;margin-bottom:1px;font-family:var(--sf);font-size:25px;font-weight:600;line-height:1.25;color:#fff8e6}#price[hidden]{display:none}@media (min-width:901px) and (min-height:501px){#price{display:none}}@media (max-width:900px) and (orientation:portrait){#pre,.lite #pre{bottom:calc(240px + var(--sb))!important}}@media (max-height:500px) and (orientation:landscape){#pre{bottom:72px!important}}
 /* 近看 */
 #near{position:absolute;left:50%;bottom:calc(26px + var(--sb));transform:translateX(-50%);display:flex;gap:10px;opacity:0;visibility:hidden;transition:.35s}#near .pl{min-width:104px}
 #tabs,.R,#strip,#deck,#dock,#allm,.snd.top{transition:opacity .35s,visibility .35s,filter .2s,translate .12s}
@@ -339,8 +339,8 @@ dl div.pr:not(.na) dd{font-family:var(--sf);font-size:28px;font-weight:600;line-
 @media (max-height:500px) and (orientation:landscape){#ui .ixg{grid-template-columns:repeat(4,minmax(0,1fr))!important}}
 @media (min-width:640px) and (max-width:900px) and (min-height:501px){#ui .ixg{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
 @media (min-width:901px) and (min-height:501px){#ui .ixg{grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:28px 18px!important}#ixt{padding:0 max(18px,calc(50vw - 610px)) 6px}}
-/* 商品資料鍵：直接看到價格 */
-#ui #info{align-content:center;line-height:1.25}#info b{font-size:17px}#info small{display:block;font-size:13px;font-weight:400;opacity:.9}#buyn{margin:2px 0 0;text-align:center;font-size:14px;line-height:1.45;color:#4d4839;text-wrap:balance}
+/* 商品資訊鍵；價格在「第幾件」上面 */
+#ui #info{align-content:center;line-height:1.25}#buyn{margin:2px 0 0;text-align:center;font-size:14px;line-height:1.45;color:#4d4839;text-wrap:balance}
 .nu #ui #buy.iv,.nu #ui #addR.iv{color:#f7f1df;text-shadow:none;background:var(--gr),linear-gradient(#5c5644,#5c5644) 0 0/0% 100% no-repeat,#2f2c23;box-shadow:inset 0 0 0 1px rgba(255,252,238,.25),0 8px 16px -6px rgba(8,8,5,.7)}.nu #ui .R .pl:not(.iv){color:#2b2921;background:none;box-shadow:inset 0 0 0 1px rgba(43,41,33,.6)}
 .nu #ui #dock #go.iv,.nu #ui #dock #add.iv{padding:0 6px 0 16px}
 /* 一排頭像 */
@@ -354,7 +354,7 @@ dl div.pr:not(.na) dd{font-family:var(--sf);font-size:28px;font-weight:600;line-
 }
 .fv{position:fixed;left:0;top:0;width:2px;height:2px;opacity:.01;pointer-events:none;z-index:-1}#ui #mo{height:44px;justify-self:start;padding-right:18px}
 </style>
-<script>{let m;try{m=localStorage.motion}catch{}if(m?m==='0':matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('calm')}</script>
+<script>{let m;try{m=localStorage.motion}catch{}if(m==='0')document.documentElement.classList.add('calm')}</script>
 <script>if(new URLSearchParams(location.search).get('ui')!=='a'){document.documentElement.classList.add('nu');document.write('<script src="ui-b.js"><\/script>')}</script>
 </head>
 <body>
@@ -364,7 +364,7 @@ dl div.pr:not(.na) dd{font-family:var(--sf);font-size:28px;font-weight:600;line-
 <div id="loc" aria-hidden="true"></div>
 <main id="ui"><section id="home" aria-label="首頁" inert><button class="snd top knob" data-t aria-label="聲音"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7.5v5h3l4 3.5V4L6 7.5z"/><path class="w" d="M12.8 7.2a4 4 0 0 1 0 5.6M15 5a7 7 0 0 1 0 10"/><path class="x" d="m13 8 4 4m0-4-4 4"/></svg></button>
   <header><h1>指揮室</h1><p id="hs" aria-live="off"></p></header>
-  <div id="hm"><div id="hq" role="group" aria-label="切換畫面"></div><button class="pl" id="mo" data-t hidden><span></span></button><div id="hx"><button class="pl iv" id="hgo" data-t><span>選擇角色<small>打開六道門看商品</small></span></button><button class="pl" id="hall" data-t><span>全部商品<small id="hallN"></small></span></button></div></div>
+  <div id="hm"><div id="hq" role="group" aria-label="切換畫面"></div><button class="pl" id="mo" data-t hidden><span></span></button><div id="hx"><button class="pl iv" id="hgo" data-t><span>選擇角色<small>找你喜歡的角色周邊</small></span></button><button class="pl" id="hall" data-t><span>全部商品<small id="hallN"></small></span></button></div></div>
 </section>
 <section id="doors" aria-label="選擇角色"><header><button id="dback" class="knob" data-t aria-label="回指揮室"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 3.5 6 10l6.5 6.5"/></svg></button><h2>選擇角色</h2></header><div id="sl"></div><div id="dx"><button class="pl iv" id="dgo" data-t><span><span id="dgt"></span><small id="dgn"></small></span></button><button class="pl" id="dall" data-t><span>全部商品<small id="dallN"></small></span></button></div></section>
 <div id="stage">
@@ -373,13 +373,13 @@ dl div.pr:not(.na) dd{font-family:var(--sf);font-size:28px;font-weight:600;line-
   <button class="snd top knob" data-t aria-label="聲音"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7.5v5h3l4 3.5V4L6 7.5z"/><path class="w" d="M12.8 7.2a4 4 0 0 1 0 5.6M15 5a7 7 0 0 1 0 10"/><path class="x" d="m13 8 4 4m0-4-4 4"/></svg></button>
   <div id="strip" aria-label="商品圖片"></div>
   <p id="pre" hidden></p>
-  <p id="tip"><b id="selc"></b><span id="tipt">點商品，近看旋轉</span></p>
+  <p id="tip"><b id="price" hidden></b><b id="selc"></b><span id="tipt">點商品，近看旋轉</span></p>
   <div id="deck">
     <button class="knob" id="prev" data-t><svg width="17" height="30" viewBox="0 0 17 30" stroke-width="2.4" aria-hidden="true"><path d="M14 3 4 15l10 12"/></svg></button>
     <div id="mid"><h1 id="hn"></h1></div><div id="film" aria-label="同一組商品"></div>
     <button class="knob" id="next" data-t><svg width="17" height="30" viewBox="0 0 17 30" stroke-width="2.4" aria-hidden="true"><path d="m3 3 10 12L3 27"/></svg></button>
   </div>
-  <div id="dock"><button class="pl" id="info">商品資料</button><button class="pl iv" id="add" data-t>加入購物車</button><a class="btn pl" id="go"></a></div>
+  <div id="dock"><button class="pl" id="info">商品資訊</button><button class="pl iv" id="add" data-t>加入購物車</button><a class="btn pl" id="go"></a></div>
   <div id="near"><button id="chip" class="pl iv" data-t></button><button id="gyro" class="pl" data-t>體感：關</button><button id="back" class="pl" data-t>結束近看</button><p>左右拖曳可旋轉</p></div>
   <div id="veil"></div>
   
