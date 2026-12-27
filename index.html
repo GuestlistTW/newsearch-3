@@ -356,6 +356,57 @@ dl div.pr:not(.na) dd{font-family:var(--sf);font-size:28px;font-weight:600;line-
 </style>
 <script>{let m;try{m=localStorage.motion}catch{}if(m==='0')document.documentElement.classList.add('calm')}</script>
 <script>if(new URLSearchParams(location.search).get('ui')!=='a'){document.documentElement.classList.add('nu');document.write('<script src="ui-b.js"><\/script>')}</script>
+<style>
+/* 首頁三個入口：尼爾系列、其他作品同寬，全部商品放下面一排 */
+#ui #hx{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;gap:8px!important}#ui #hx .pl{height:56px;font-size:18px}#ui #hx #hall{grid-column:1/-1;height:44px;font-size:16px}#hall span{display:flex;align-items:baseline;gap:8px}#ui #hx.solo #hgo{grid-column:1/-1}#hx [hidden]{display:none!important}
+@media (min-width:901px) and (min-height:501px){#ui #hx .pl{height:64px;font-size:20px}#ui #hx #hall{height:50px;font-size:17px}}
+@media (max-height:500px) and (orientation:landscape){#ui #hx .pl{height:46px}#ui #hx #hall{height:38px}}
+/* 其他作品：米白展牆 */
+#lib{position:absolute;inset:0;overflow:hidden;color:#2b2921;visibility:hidden;opacity:0;pointer-events:auto;transition:opacity .25s,visibility .25s;background:radial-gradient(120% 70% at 12% -6%,#fffdf4,rgba(255,253,244,0) 62%),linear-gradient(168deg,#e9e4d4 0,#dad4bd 52%,#c4bca4 100%)}
+#lib::before{content:"";position:absolute;inset:0;background:var(--gr);opacity:.55;pointer-events:none}
+/* 地面與踢腳線 */
+#lib::after{content:"";position:absolute;left:0;right:0;bottom:0;height:calc(142px + var(--sb));background:linear-gradient(#a49c84,#bdb59c 34%,#cfc8b1);box-shadow:inset 0 4px #3a372c,inset 0 14px 16px -8px rgba(48,43,30,.5),0 -1px rgba(255,252,240,.8);pointer-events:none}
+.libon #lib{visibility:visible;opacity:1}.libon #home,.ixon #lib{opacity:0!important;visibility:hidden!important}.libon #home{transition-delay:.3s}
+.libon #lib{animation:lbo .55s cubic-bezier(.5,0,.15,1)}@keyframes lbo{from{clip-path:circle(0 at var(--ox,30%) var(--oy,84%));filter:brightness(1.5)}to{clip-path:circle(150vmax at var(--ox,30%) var(--oy,84%));filter:none}}
+#lib header{position:absolute;z-index:3;left:12px;top:calc(8px + var(--st));display:flex;align-items:center;gap:14px;height:50px}#lib h2{margin:0;font-family:var(--sf);font-size:28px;font-weight:600;line-height:1.2;color:#2b2921}#lback{width:50px}#lback svg{width:20px;height:20px;stroke-width:1.8}.nu #ui #lback{color:#eee8d4;background:var(--gr),#2f2c23!important;box-shadow:0 8px 14px -8px rgba(48,43,30,.7)}
+/* 牆上的浮雕字：跟著中間的作品換 */
+#lw{position:absolute;left:0;right:0;top:calc(66px + var(--st));display:flex;justify-content:center;gap:.04em;font:600 min(calc(88vw/max(3,var(--n,4))),17vh)/1.1 var(--sf);color:#d6cfb9;text-shadow:-1px -1px 1px rgba(92,84,62,.5),2px 3px 2px rgba(255,254,246,.95);white-space:nowrap;pointer-events:none}#lw span{animation:lw .5s calc(var(--i)*45ms) var(--e) backwards}@keyframes lw{from{opacity:0;translate:0 14px}}
+/* 展板 */
+#ll{position:absolute;z-index:1;left:0;right:0;top:calc(70px + var(--st));bottom:calc(84px + var(--sb));display:flex;align-items:center;perspective:900px;perspective-origin:50% 44%;scrollbar-width:none;touch-action:pan-x}#ll::-webkit-scrollbar{display:none}
+#ll.row{overflow:auto hidden;scroll-snap-type:x mandatory;padding:0 calc(50vw - var(--pw)/2);gap:22px}#ll.one{justify-content:center}
+#ll{--pw:min(66vw,calc((100vh - 330px)*.8),380px)}#ll.one{--pw:min(80vw,calc((100vh - 330px)*.8),420px)}
+#ui .lp{position:relative;flex:none;width:var(--pw);padding:0;margin-top:34px;display:block;text-align:left;color:#2b2921;background:none;scroll-snap-align:center;touch-action:pan-x;transform-style:preserve-3d}.li{display:grid;justify-items:start;transform-style:preserve-3d;transform:translateX(calc(var(--x,0)*3%)) translateZ(calc(var(--a,0)*-120px)) rotateY(calc(var(--x,0)*-24deg + var(--mx,0)*7deg)) rotateX(calc(var(--my,0)*-4deg));transition:opacity .25s}
+.libon .li{animation:lp .5s calc(.12s + var(--i)*60ms) var(--e) backwards}@keyframes lp{from{opacity:0;transform:translateZ(-520px)}}
+.lf{position:relative;display:block;width:100%;aspect-ratio:4/5;transform-style:preserve-3d;background:radial-gradient(90% 70% at 26% 10%,#fffefa,rgba(255,254,250,0) 70%),linear-gradient(160deg,#f3efe3,#d8d1bc);box-shadow:inset 0 0 0 2px #2f2c23,inset 0 0 0 7px #ece7d8,inset 0 0 0 8px rgba(47,44,35,.35),18px 26px 34px -8px rgba(62,54,34,.5),46px 60px 70px -20px rgba(62,54,34,.38)}
+/* 6px 的側邊：只有選中的展板顯出作品的顏色 */
+.lf::before{content:"";position:absolute;top:0;bottom:0;right:-6px;width:6px;background:linear-gradient(#55503f,#2b2921);transform-origin:0 50%;transform:skewY(45deg);transform-origin:0 0;transition:background .2s}.lf::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:6px;background:#23211a;transform:skewX(45deg);transform-origin:0 0;transition:background .2s}
+.lp[aria-pressed=true] .lf::before{background:var(--c,#6f6a58)}.lp[aria-pressed=true] .lf::after{background:var(--c,#6f6a58);filter:brightness(.72)}
+/* 去背商品突出框外，影子落在板上；照片卡則整張放進框裡 */
+.lf img{position:absolute;left:7%;top:7%;width:86%;height:86%;object-fit:contain;object-position:50% 56%;transform:translateZ(30px) translateX(calc(var(--mx,0)*-8px));filter:drop-shadow(12px 18px 12px rgba(58,50,32,.42))}
+.lf.ph img{left:8px;top:8px;width:calc(100% - 16px);height:calc(100% - 16px);object-position:50% 50%;transform:none;filter:none}.lf img:not([src]){display:none}
+.ln{margin-top:18px;font:600 22px/1.3 var(--sf);transform:translateZ(20px)}.lp small{font-size:14px;color:#5b5544;transform:translateZ(20px)}
+/* 選過的光：只掃一次 */
+.lp[aria-pressed=true] .lf>img{transition:scale .3s}.lib-s{display:none}
+/* 五部以上：雙欄直捲 */
+#ll.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;align-content:start;gap:26px 22px;padding:26px 20px 90px;overflow:hidden auto;perspective:none;touch-action:pan-y;overscroll-behavior:contain;-webkit-mask:linear-gradient(transparent,#000 22px);mask:linear-gradient(transparent,#000 22px)}#ll.cols{z-index:2}#ui #ll.cols .lp{width:auto;margin:0;touch-action:pan-y}#ll.cols .li{transform:none}#ll.cols .ln{font-size:18px;margin-top:14px}#ll.cols .lf img{transform:none}#lib:has(#ll.cols) #lw{display:none}
+#ld{position:absolute;z-index:3;left:12px;right:12px;bottom:calc(12px + var(--sb))}#ui #ld .pl{width:100%;height:58px;font-size:18px}#ld small{margin-left:10px;font-size:14px;font-weight:400}.nu #ui #ld .pl.iv{color:#f7f1df;background:var(--gr),linear-gradient(#5c5644,#5c5644) 0 0/0% 100% no-repeat,#2f2c23;box-shadow:inset 0 0 0 1px rgba(255,252,238,.25),0 12px 18px -8px rgba(48,43,30,.75)}.nu #ui #ld .pl.iv:active{background-size:auto,100% 100%,auto}
+/* 走進展板 */
+#lib.go .lp{opacity:0}#lib.go .lp[aria-pressed=true]{opacity:1}#lib.go .lp[aria-pressed=true] .li{transition:transform .3s ease-out;transform:translateZ(260px)}#lib.go .ln,#lib.go .lp small,#lib.go #lw,#lib.go header{opacity:0;transition:opacity .2s}
+@media (min-width:901px) and (min-height:501px){#lib header{left:3.6vw;top:20px;height:58px}#lback{width:58px}#lib h2{font-size:38px}#ll{bottom:142px}#ll.row{padding:0 calc(50vw - var(--pw)/2);gap:40px}#ll.cols{grid-template-columns:repeat(4,minmax(0,1fr));padding:40px 3.6vw 100px;gap:40px}#ld{left:auto;right:3.6vw;bottom:26px;width:380px}#lw{font-size:min(calc(50vw/max(4,var(--n,4))),12vh);top:12px}}
+@media (max-height:500px) and (orientation:landscape){#ll{--pw:min(30vw,calc((100vh - 170px)*.8));bottom:16px}#ll.one{--pw:min(30vw,calc((100vh - 170px)*.8))}#ui .lp{margin-top:0}#ld{left:auto;width:240px}#ui #ld .pl{height:50px}#lib::after{height:64px}.ln{margin-top:8px;font-size:18px}}
+.calm #lib,.calm #lib *{animation:none!important;transition:none!important}
+/* 其他作品的商品頁：同一套操作，換成亮的展室 */
+.lib #tip{color:#2b2921;text-shadow:0 0 8px #f3efe2,0 0 3px #f3efe2}.lib #price{color:#2b2921}
+.nu.nu .lib #ui #deck :is(#prev,#next),.lib #ui #deck :is(#prev,#next){color:#2b2921}.lib #ui #deck :is(#prev,#next) svg{filter:drop-shadow(0 1px 3px #f5f1e4)}
+.lib #deck::before{background:radial-gradient(50% 100% at 50% 100%,rgba(58,50,32,.26),transparent 72%),linear-gradient(90deg,transparent,rgba(43,41,33,.7) 22%,#2b2921 50%,rgba(43,41,33,.7) 78%,transparent) 0 100%/100% 1px no-repeat}.lib #deck::after{background:linear-gradient(var(--or),var(--or)) calc(var(--p,0)/max(1,var(--n,1) - 1)*100%) 0/max(12px,calc(100%/var(--n,1))) 100% no-repeat,rgba(43,41,33,.25)}
+.lib .glass.data{background-color:#dcd6c2}@media (max-width:1180px){#buyS{display:none}}.lib #near p{color:#2b2921;text-shadow:0 0 6px #f3efe2}.lib .scan{opacity:0}.lib #vt>div{color:#2f2c22;text-shadow:0 2px 14px rgba(246,242,228,.8)}
+</style>
+<style>/* 預購的 NEW 標籤 */
+.new{position:relative;display:inline-block;overflow:hidden;padding:0 5px;font:800 12px/20px "Noto Sans TC",sans-serif;letter-spacing:.04em;color:#2b2921;background:var(--or);clip-path:polygon(0 0,100% 0,100% calc(100% - 6px),calc(100% - 6px) 100%,0 100%)}.new::before{content:"";position:absolute;inset:2px 2px auto;height:1px;background:rgba(43,41,33,.55)}
+.new::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.75) 50%,transparent 65%);transform:translateX(-110%);animation:nw 5s 1.5s infinite}@keyframes nw{0%{transform:translateX(-110%)}16%,100%{transform:translateX(110%)}}.calm .new::after,.ixon #sel .new::after{animation:none}
+.fc .new{margin-right:8px;vertical-align:1px}#ui #pkr .tb:has(.new) .tn{font-weight:700}
+@media (max-width:430px) and (orientation:portrait){#ui #pkr:has(.new) .tb{flex-basis:38px;font-size:12px}#pkr:has(.new) .av,#pkr:has(.new) .av img{width:35px;height:35px}#pkr .av:has(.new){width:38px}.av .new{padding:0 4px;font-size:11px}}
+</style>
 </head>
 <body>
 <canvas id="c" aria-label="商品立體檢視"></canvas>
@@ -364,9 +415,10 @@ dl div.pr:not(.na) dd{font-family:var(--sf);font-size:28px;font-weight:600;line-
 <div id="loc" aria-hidden="true"></div>
 <main id="ui"><section id="home" aria-label="首頁" inert><button class="snd top knob" data-t aria-label="聲音"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7.5v5h3l4 3.5V4L6 7.5z"/><path class="w" d="M12.8 7.2a4 4 0 0 1 0 5.6M15 5a7 7 0 0 1 0 10"/><path class="x" d="m13 8 4 4m0-4-4 4"/></svg></button>
   <header><h1>指揮室</h1><p id="hs" aria-live="off"></p></header>
-  <div id="hm"><div id="hq" role="group" aria-label="切換畫面"></div><button class="pl" id="mo" data-t hidden><span></span></button><div id="hx"><button class="pl iv" id="hgo" data-t><span>選擇角色<small>找你喜歡的角色周邊</small></span></button><button class="pl" id="hall" data-t><span>全部商品<small id="hallN"></small></span></button></div></div>
+  <div id="hm"><div id="hq" role="group" aria-label="切換畫面"></div><button class="pl" id="mo" data-t hidden><span></span></button><div id="hx"><button class="pl iv" id="hgo" data-t><span>尼爾系列</span></button><button class="pl" id="hoth" data-t><span>其他作品</span></button><button class="pl" id="hall" data-t><span>全部商品<small id="hallN"></small></span></button></div></div>
 </section>
-<section id="doors" aria-label="選擇角色"><header><button id="dback" class="knob" data-t aria-label="回指揮室"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 3.5 6 10l6.5 6.5"/></svg></button><h2>選擇角色</h2></header><div id="sl"></div><div id="dx"><button class="pl iv" id="dgo" data-t><span><span id="dgt"></span><small id="dgn"></small></span></button><button class="pl" id="dall" data-t><span>全部商品<small id="dallN"></small></span></button></div></section>
+<section id="doors" aria-label="選擇角色"><header><button id="dback" class="knob" data-t aria-label="回指揮室"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 3.5 6 10l6.5 6.5"/></svg></button><h2>尼爾系列</h2></header><div id="sl"></div><div id="dx"><button class="pl iv" id="dgo" data-t><span><span id="dgt"></span><small id="dgn"></small></span></button><button class="pl" id="dall" data-t><span>全部商品<small id="dallN"></small></span></button></div></section>
+<section id="lib" aria-label="其他作品" inert><div id="lw" aria-hidden="true"></div><header><button id="lback" class="knob" data-t aria-label="回指揮室"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 3.5 6 10l6.5 6.5"/></svg></button><h2>其他作品</h2></header><div id="ll"></div><div id="ld"><button class="pl iv" id="lgo" data-t><span><span id="lgt"></span><small id="lgn"></small></span></button></div></section>
 <div id="stage">
   <button id="toHome" class="knob" data-t aria-label="回首頁"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 9.5 10 3.5l7 6M5 8.5v8h10v-8"/></svg></button>
   <div id="cat" role="group" aria-label="切換分類"><div id="psw"><button id="pkall" data-t aria-label="商品清單">商品清單</button></div><div id="pkr"></div><div id="pkc"></div><p id="pkm" role="status"></p></div>
