@@ -1068,6 +1068,11 @@ window.GALLERY = {
      "圖": "https://stat.ameba.jp/user_images/20260829/21/512hp0/40/db/j/o1080108015816965927.jpg?cax=1280-720",
      "標題": "鑰匙圈系列合照局部",
      "來源": "網路"
+    },
+    {
+     "圖": "https://store.jp.square-enix.com/img/goods/L/MNR0446_001.jpg",
+     "標題": "A2 款",
+     "來源": "網路"
     }
    ]
   },
@@ -1407,6 +1412,16 @@ window.GALLERY = {
   "N045": {
    "官方": [
     {
+     "圖": "https://ecommerce.datablitz.com.ph/cdn/shop/products/61j6cahjd3L._AC_SL1465.png?v=1676904806&width=600",
+     "標題": "亞當＆夏娃",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://gamestalk.net/wp-content/uploads/2017/11/nier-automata-figure_171110.jpg",
+     "標題": "2B與機械生命體四格圖",
+     "來源": "網路"
+    },
+    {
      "圖": "https://hs-tamtam.co.jp/images/public/products/4988601338844_003.jpg",
      "標題": "9S雙刀與輔助機",
      "來源": "網路"
@@ -1417,58 +1432,13 @@ window.GALLERY = {
      "來源": "網路"
     },
     {
-     "圖": "https://gamestalk.net/wp-content/uploads/2017/11/nier-automata-figure_171110.jpg",
-     "標題": "2B與機械生命體四格圖",
+     "圖": "https://www.hlj.com/productimages/enx/enx33419_0.jpg",
+     "標題": "機械生命體套組",
      "來源": "網路"
     },
     {
-     "圖": "https://hs-tamtam.co.jp/images/public/products/4988601338844_004.jpg",
-     "標題": "9S戰鬥與特效動作",
-     "來源": "網路"
-    },
-    {
-     "圖": "https://d2ev13g7cze5ka.cloudfront.net/enx/enx34411_6_1560757943.jpg?v=1560757943",
-     "標題": "雙子角色揮劍動作",
-     "來源": "網路"
-    },
-    {
-     "圖": "https://hs-tamtam.co.jp/images/public/products/4988601338844_002.jpg",
-     "標題": "9S無眼罩持刀",
-     "來源": "網路"
-    },
-    {
-     "圖": "https://d2ev13g7cze5ka.cloudfront.net/enx/enx34411_3_1560757904.jpg?v=1560757904",
-     "標題": "雙子角色持劍動作",
-     "來源": "網路"
-    },
-    {
-     "圖": "https://hs-tamtam.co.jp/images/public/products/4988601338844_001.jpg",
-     "標題": "9S背面持刀",
-     "來源": "網路"
-    },
-    {
-     "圖": "https://d2ev13g7cze5ka.cloudfront.net/enx/enx34411_1_1560757902.jpg?v=1560757902",
-     "標題": "雙子角色立姿",
-     "來源": "網路"
-    },
-    {
-     "圖": "https://hs-tamtam.co.jp/images/public/products/4988601338844_005.jpg",
-     "標題": "9S揮刀與輔助機",
-     "來源": "網路"
-    },
-    {
-     "圖": "https://d2ev13g7cze5ka.cloudfront.net/enx/enx34411_5_1560757915.jpg?v=1560757915",
-     "標題": "雙子角色側背面",
-     "來源": "網路"
-    },
-    {
-     "圖": "https://hs-tamtam.co.jp/images/public/products/4988601338844_007.jpg",
-     "標題": "9S替換造型特寫",
-     "來源": "網路"
-    },
-    {
-     "圖": "https://d2ev13g7cze5ka.cloudfront.net/enx/enx34411_4_1560757938.jpg?v=1560757938",
-     "標題": "雙子角色正面",
+     "圖": "https://resize.cdn.otakumode.com/ex/700.700/shop/product/4b1c7afda4d24aa4bff3dcde1d6c0c9d.jpg",
+     "標題": "亞當＆夏娃近看",
      "來源": "網路"
     },
     {
@@ -1477,18 +1447,13 @@ window.GALLERY = {
      "來源": "網路"
     },
     {
-     "圖": "https://d2ev13g7cze5ka.cloudfront.net/enx/enx34411_2_1560757935.jpg?v=1560757935",
-     "標題": "雙子角色側面",
+     "圖": "https://d2ev13g7cze5ka.cloudfront.net/enx/enx34411_6_1560757943.jpg?v=1560757943",
+     "標題": "雙子角色揮劍動作",
      "來源": "網路"
     },
     {
-     "圖": "https://hs-tamtam.co.jp/images/public/products/4988601338844_009.jpg",
-     "標題": "9S本體與替換配件",
-     "來源": "網路"
-    },
-    {
-     "圖": "https://hs-tamtam.co.jp/images/public/products/4988601338844_008.jpg",
-     "標題": "9S配件一覽",
+     "圖": "https://www.hlj.com/productimages/enx/enx33419_4.jpg",
+     "標題": "機械生命體套組配件",
      "來源": "網路"
     }
    ]
@@ -1960,6 +1925,477 @@ window.GALLERY = {
     {
      "圖": "https://cdn.amnibus.com/upload/save_image/20260819165344_6a856108772be5.26510527.jpg",
      "標題": "A2 場景立牌正面",
+     "來源": "網路"
+    }
+   ]
+  },
+  "N061": {
+   "官方": [
+    {
+     "圖": "https://cdn.suruga-ya.jp/database/pics_webp/game/892596914.jpg.webp",
+     "標題": "D賞明信片系列合照",
+     "來源": "網路"
+    }
+   ]
+  },
+  "N062": {
+   "官方": [
+    {
+     "圖": "https://segaplaza.jp/images-v3/prize/D121663_14a12d/large/D121663_01.webp",
+     "標題": "系列合照情境圖",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://segaplaza.jp/images-v3/prize/D121663_14a12d/large/D121663_02.webp",
+     "標題": "系列合照正面",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://segaplaza.jp/images-v3/prize/D121663_14a12d/large/D121663_03.webp",
+     "標題": "系列合照側面",
+     "來源": "網路"
+    }
+   ]
+  },
+  "N063": {
+   "買家": [
+    {
+     "圖": "https://mediaworld.co.jp/cdn/shop/files/cg51402482.jpg?v=1749580374",
+     "標題": "外盒正面",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://mediaworld.co.jp/cdn/shop/files/cg51402482_2.jpg?v=1749580374",
+     "標題": "外盒側面系列合照",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://mediaworld.co.jp/cdn/shop/files/cg51402482_3.jpg?v=1749580375",
+     "標題": "外盒背面",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://mediaworld.co.jp/cdn/shop/files/cg51402482_4.jpg?v=1749580374",
+     "標題": "外盒另一側系列合照",
+     "來源": "網路"
+    }
+   ]
+  },
+  "N065": {
+   "官方": [
+    {
+     "圖": "https://hon-hikidashi.jp/wp-content/uploads/3025/01/0f50e81e2157a36b3701304874f65af1.png.webp",
+     "標題": "全5種書籤官方圖",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://hon-hikidashi.jp/wp-content/uploads/3025/01/0f50e81e2157a36b3701304874f65af1.png",
+     "標題": "全5種書籤官方圖",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://www.inside-games.jp/imgs/zoom/1547480.jpg",
+     "標題": "全五款特典書籤正面",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://media.gamepedia.jp/premium/wp-content/uploads/sites/5/2025/04/11114426/sub1-8.png",
+     "標題": "全五款特典書籤正面",
+     "來源": "網路"
+    }
+   ]
+  },
+  "N066": {
+   "官方": [
+    {
+     "圖": "https://www.eva-info.jp/cab/wp-content/uploads/2018/08/1808item_c7006307_1.jpg",
+     "標題": "展開翅膀雙體展示",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://www.eva-info.jp/cab/wp-content/uploads/2018/08/1808item_c7006307_4.jpg",
+     "標題": "系列合照展示",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://www.eva-info.jp/cab/wp-content/uploads/2018/08/1808item_c7006307_5.jpg",
+     "標題": "多體系列合照",
+     "來源": "網路"
+    }
+   ]
+  },
+  "N067": {
+   "官方": [
+    {
+     "圖": "https://store.jp.square-enix.com/img/goods/L/MNR0394_001.jpg",
+     "標題": "商品本體斜視圖",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://resize.cdn.otakumode.com/ex/700.700/shop/product/5905ad2c88404524849dcb807ee788c7.jpg",
+     "標題": "托盤置物示意",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://resize.cdn.otakumode.com/ex/700.700/shop/product/4097b4288d3a4a85af7dc517247db5d2.jpg",
+     "標題": "托盤正面",
+     "來源": "網路"
+    }
+   ]
+  },
+  "N070": {
+   "官方": [
+    {
+     "圖": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/47300/6KmPAh0VLkGq3Jd284naWicE7wzyBDN5.jpg",
+     "標題": "上半身特寫",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/47300/UjVr0P7kqn5uNhGFRa6zs8gxvDJbiB2m.jpg",
+     "標題": "側面全身照",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/47300/687krjyBKzhNRQ2vF4Jtf9D0PMGiEepa.jpg",
+     "標題": "背面全身照",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/47300/uV0yqXBeRchb1SLkwCA5saZGNjQEvTmt.jpg",
+     "標題": "灰底全身照",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/47300/tviCsFz5yNLcPTVadQ831pMJUA0bnZm7.jpg",
+     "標題": "正面全身照",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://www.goodsmile.com/gsc-webrevo-sdk-storage-prd/product/image/47300/WZyRPMvACkFQBX9DuLdr8bHpzSn0JYji.jpg",
+     "標題": "灰底半身特寫",
+     "來源": "網路"
+    }
+   ]
+  },
+  "N071": {
+   "官方": [
+    {
+     "圖": "https://shop.r10s.jp/pyrais/cabinet/item-image_20250214/prs-s0-022269-01.jpg",
+     "標題": "正面站立展示",
+     "來源": "網路"
+    }
+   ],
+   "買家": [
+    {
+     "圖": "https://static.mercdn.net/item/detail/orig/photos/m17165143400_1.jpg?1779454035",
+     "標題": "正面與金屬支架",
+     "來源": "網路"
+    }
+   ]
+  },
+  "N072": {
+   "官方": [
+    {
+     "圖": "https://d2ev13g7cze5ka.cloudfront.net/enx/enx36379_3_1653557407.jpg?v=1653557407",
+     "標題": "躍起揮刀全身",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://d2ev13g7cze5ka.cloudfront.net/enx/enx36379_5_1653557415.jpg?v=1653557415",
+     "標題": "上半身手持白花",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://d2ev13g7cze5ka.cloudfront.net/enx/enx36379_6_1653557437.jpg?v=1653557437",
+     "標題": "背面雙刀姿勢",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://d2ev13g7cze5ka.cloudfront.net/enx/enx36379_2_1653557441.jpg?v=1653557441",
+     "標題": "俯身扶刀全身",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://d2ev13g7cze5ka.cloudfront.net/enx/enx36379_7_1653557410.jpg?v=1653557410",
+     "標題": "本體底座與全配件",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://d2ev13g7cze5ka.cloudfront.net/enx/enx36379_0_1653557431.jpg?v=1653557431",
+     "標題": "正面持雙刀與書本",
+     "來源": "網路"
+    }
+   ]
+  },
+  "N073": {
+   "官方": [
+    {
+     "圖": "https://www.kikatek.com/MMRes/ResourcesMultimediaProducts/-/1153/K1415406_m145356.jpg",
+     "標題": "音樂盒本體",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://img.youtube.com/vi/nL19flo8CUg/hqdefault.jpg",
+     "標題": "音樂盒實拍",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://www.kikatek.com/MMRes/ResourcesMultimediaProducts/-/1153/K1415406_g1_145439.jpg",
+     "標題": "外盒包裝",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://store.jp.square-enix.com/img/goods/L/MNR0438_001.jpg",
+     "標題": "音樂盒外觀",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://www.kikatek.com/MMRes/ResourcesMultimediaProducts/Piper-G600/1153/K1415406_m145356.jpg",
+     "標題": "音樂盒本體",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://cdn11.bigcommerce.com/s-6rs11v9w2d/images/stencil/1280x1280/products/3540/18307/NieR_Music_Box_Weight_of_theWorld_%25C3%25BB_%25C3%25A6%25C2%25A6__51252.1739645360.jpg?c=1",
+     "標題": "音樂盒本體",
+     "來源": "網路"
+    }
+   ]
+  },
+  "N074": {
+   "買家": [
+    {
+     "圖": "https://cdn-ak.f.st-hatena.com/images/fotolife/a/akadani/20250811/20250811190024.jpg",
+     "標題": "展覽周邊系列合照",
+     "來源": "網路"
+    }
+   ]
+  },
+  "N076": {
+   "官方": [
+    {
+     "圖": "https://cdn11.bigcommerce.com/s-6rs11v9w2d/images/stencil/1280x1280/products/2480/10178/d99556a36d677a2b39f8f37297fbca17_1920_KR__77467.1674685831.jpg?c=1",
+     "標題": "壓克力磚系列合照",
+     "來源": "網路"
+    }
+   ]
+  },
+  "N078": {
+   "官方": [
+    {
+     "圖": "https://static.mercdn.net/item/detail/orig/photos/m31944409571_1.jpg?1740191122",
+     "標題": "亞當明信片斜拍實物",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://static.mercdn.net/item/detail/orig/photos/m45822353052_1.jpg?1740136586",
+     "標題": "亞當明信片與板系列合照",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://static.mercdn.net/item/detail/orig/photos/m45822353052_2.jpg",
+     "標題": "官方商品圖系列合照",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://cdn.suruga-ya.jp/database/pics_webp/game/892596914.jpg.webp",
+     "標題": "明信片系列合照",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://static.mercdn.net/item/detail/orig/photos/m39278662048_1.jpg?1796561861",
+     "標題": "明信片系列合照",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://static.mercdn.net/item/detail/orig/photos/m59002292687_1.jpg?1740199508",
+     "標題": "亞當明信片系列合照",
+     "來源": "網路"
+    }
+   ]
+  },
+  "N079": {
+   "官方": [
+    {
+     "圖": "https://static.mercdn.net/item/detail/orig/photos/m59239933122_1.jpg?1745813651",
+     "標題": "明信片組三張實拍",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://static.mercdn.net/item/detail/orig/photos/m59239933122_2.jpg",
+     "標題": "正面實拍",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://static.mercdn.net/item/detail/orig/photos/m59239933122_4.jpg",
+     "標題": "組內對望款明信片",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://static.mercdn.net/item/detail/orig/photos/m59239933122_3.jpg",
+     "標題": "組內側臉款明信片",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://static.mercdn.net/item/detail/orig/photos/m39278662048_1.jpg?1796561861",
+     "標題": "明信片系列合照",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0208/users/adfd7ce64cb09aa02973e7ba4324cce7b0b1f031/i-img1200x1200-1786942490978m5opo4.jpg",
+     "標題": "明信片周邊系列合照",
+     "來源": "網路"
+    }
+   ]
+  },
+  "N080": {
+   "官方": [
+    {
+     "圖": "https://cdn.suruga-ya.jp/database/pics_webp/game/892596914.jpg.webp",
+     "標題": "D賞明信片系列合照",
+     "來源": "網路"
+    }
+   ]
+  },
+  "N081": {
+   "官方": [
+    {
+     "圖": "https://cdn.suruga-ya.jp/database/pics_webp/game/892596914.jpg.webp",
+     "標題": "明信片全系列合照",
+     "來源": "網路"
+    }
+   ],
+   "買家": [
+    {
+     "圖": "https://static.mercdn.net/item/detail/orig/photos/m29198781880_1.jpg?1793671781",
+     "標題": "莉莉與司令官系列合照",
+     "來源": "網路"
+    }
+   ]
+  },
+  "N082": {
+   "官方": [
+    {
+     "圖": "https://assets.mercari-shops-static.com/-/large/plain/opXsCYEkLdbBeXedxismeW.webp@jpg",
+     "標題": "6O明信片三入組正面",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://cdn.suruga-ya.jp/database/pics_webp/game/892596914.jpg.webp",
+     "標題": "明信片組系列合照",
+     "來源": "網路"
+    }
+   ]
+  },
+  "N083": {
+   "官方": [
+    {
+     "圖": "https://static.mercdn.net/item/detail/orig/photos/m68988465854_1.jpg?1766284920",
+     "標題": "司令官明信片三張組",
+     "來源": "網路"
+    }
+   ],
+   "買家": [
+    {
+     "圖": "https://static.mercdn.net/item/detail/orig/photos/m39278662048_1.jpg?1796561861",
+     "標題": "系列合照含司令官明信片",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://static.mercdn.net/item/detail/orig/photos/m29198781880_1.jpg?1793671781",
+     "標題": "司令官款系列合照",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://static.mercdn.net/item/detail/orig/photos/m39278662048_2.jpg",
+     "標題": "背面包裝標示",
+     "來源": "網路"
+    }
+   ]
+  },
+  "N084": {
+   "官方": [
+    {
+     "圖": "https://cdn11.bigcommerce.com/s-6rs11v9w2d/images/stencil/1280x1280/products/2480/10178/d99556a36d677a2b39f8f37297fbca17_1920_KR__77467.1674685831.jpg?c=1",
+     "標題": "五款系列合照",
+     "來源": "網路"
+    }
+   ]
+  },
+  "N085": {
+   "官方": [
+    {
+     "圖": "https://cdn11.bigcommerce.com/s-6rs11v9w2d/products/2480/images/10175/2bf0c5b9d423dea88469660e589f91c6_1920_KR__73450.1674685828.386.513.jpg?c=1",
+     "標題": "壓克力磚正面",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://cdn11.bigcommerce.com/s-6rs11v9w2d/images/stencil/1280x1280/products/2480/10175/2bf0c5b9d423dea88469660e589f91c6_1920_KR__73450.1674685828.jpg?c=1",
+     "標題": "壓克力磚正面",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://cdn11.bigcommerce.com/s-6rs11v9w2d/images/stencil/1280x1280/products/2480/10176/8f0882886c0581b2bdffaf69c6f7e8c4_1920_KR__40029.1674685830.jpg?c=1",
+     "標題": "壓克力磚斜側面",
+     "來源": "網路"
+    },
+    {
+     "圖": "https://cdn11.bigcommerce.com/s-6rs11v9w2d/images/stencil/1280x1280/products/2480/10178/d99556a36d677a2b39f8f37297fbca17_1920_KR__77467.1674685831.jpg?c=1",
+     "標題": "壓克力磚系列合照",
+     "來源": "網路"
+    }
+   ]
+  },
+  "N086": {
+   "官方": [
+    {
+     "圖": "https://cdn11.bigcommerce.com/s-6rs11v9w2d/images/stencil/1280x1280/products/2480/10178/d99556a36d677a2b39f8f37297fbca17_1920_KR__77467.1674685831.jpg?c=1",
+     "標題": "五款系列合照",
+     "來源": "網路"
+    }
+   ]
+  },
+  "N087": {
+   "官方": [
+    {
+     "圖": "https://cdn11.bigcommerce.com/s-6rs11v9w2d/images/stencil/1280x1280/products/2480/10178/d99556a36d677a2b39f8f37297fbca17_1920_KR__77467.1674685831.jpg?c=1",
+     "標題": "壓克力磚系列合照",
+     "來源": "網路"
+    }
+   ]
+  },
+  "N089": {
+   "買家": [
+    {
+     "圖": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0208/users/adfd7ce64cb09aa02973e7ba4324cce7b0b1f031/i-img1200x1200-1786942490978m5opo4.jpg",
+     "標題": "同款吊飾實拍",
+     "來源": "網路"
+    }
+   ]
+  },
+  "N090": {},
+  "N096": {
+   "買家": [
+    {
+     "圖": "https://static.mercdn.net/item/detail/orig/photos/m59002292687_1.jpg?1740199508",
+     "標題": "同款吊飾實拍",
+     "來源": "網路"
+    }
+   ]
+  },
+  "N097": {
+   "買家": [
+    {
+     "圖": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0208/users/adfd7ce64cb09aa02973e7ba4324cce7b0b1f031/i-img1200x1200-1786942490978m5opo4.jpg",
+     "標題": "同款吊飾實拍",
+     "來源": "網路"
+    }
+   ]
+  },
+  "N099": {
+   "買家": [
+    {
+     "圖": "https://static.mercdn.net/item/detail/orig/photos/m59002292687_1.jpg?1740199508",
+     "標題": "同款吊飾實拍",
      "來源": "網路"
     }
    ]
